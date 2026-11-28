@@ -1,0 +1,7 @@
+# Everything in requirements.txt, plus RAGAS for the evaluation harness (evaluation/).
+# Kept separate because RAGAS pulls in many large packages that the app itself does not
+# need. Install with: pip install -r requirements-eval.txt
+-r requirements.txt
+# Pinned below 0.5 because RAGAS changed its API between 0.3 and 0.4, and run_eval.py is
+# written for 0.4. Raise the limit only after re-running the evaluation tests.
+ragas>=0.4,<0.5    # the evaluation metrics (evaluation/run_eval.py)

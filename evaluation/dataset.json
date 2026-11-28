@@ -1,0 +1,125 @@
+{
+  "description": "Ground-truth questions for the fictional 'Aurora X200 Home Battery' owner's guide. Every fact is invented, so a correct answer can only come from retrieval, never from the model's own knowledge. Add your own PDFs to evaluation/docs/ and your own items below.",
+  "items": [
+    {
+      "id": "q01",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How much usable energy capacity does the Aurora X200 have?",
+      "reference": "The Aurora X200 has a usable energy capacity of 13.5 kWh.",
+      "reference_page": 1,
+      "evidence": "Usable energy capacity: 13.5 kWh"
+    },
+    {
+      "id": "q02",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What battery chemistry do the cells use?",
+      "reference": "The cells use lithium iron phosphate (LiFePO4) chemistry.",
+      "reference_page": 1,
+      "evidence": "lithium iron phosphate (LiFePO4)"
+    },
+    {
+      "id": "q03",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What size circuit breaker does the battery need?",
+      "reference": "It needs a dedicated 40 A two-pole circuit breaker in the main distribution board.",
+      "reference_page": 2,
+      "evidence": "dedicated 40 A two-pole circuit breaker"
+    },
+    {
+      "id": "q04",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How many units can be connected in parallel?",
+      "reference": "Up to four Aurora X200 units can be connected in parallel.",
+      "reference_page": 2,
+      "evidence": "up to four Aurora X200 units"
+    },
+    {
+      "id": "q05",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What ambient temperature range can the battery operate in?",
+      "reference": "It can operate at ambient temperatures from minus 10 degrees Celsius to 50 degrees Celsius.",
+      "reference_page": 2,
+      "evidence": "from minus 10 degrees Celsius to 50 degrees Celsius"
+    },
+    {
+      "id": "q06",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What is the default backup reserve and how do I change it?",
+      "reference": "The default backup reserve is 20 percent of the usable capacity. To change it, open the Aurora app and go to Settings, then Energy, then Backup Reserve, and move the slider.",
+      "reference_page": 3,
+      "evidence": "Settings, then Energy, then Backup Reserve"
+    },
+    {
+      "id": "q07",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What does Storm Guard mode do?",
+      "reference": "When a severe weather warning is issued for the area within the next 48 hours, Storm Guard automatically charges the battery to 100 percent so it is ready for an outage.",
+      "reference_page": 3,
+      "evidence": "charges to 100 percent"
+    },
+    {
+      "id": "q08",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "When does the battery install firmware updates?",
+      "reference": "Updates are installed automatically at 3:00 AM local time, provided the unit is connected to Wi-Fi or Ethernet.",
+      "reference_page": 4,
+      "evidence": "3:00 AM local time"
+    },
+    {
+      "id": "q09",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How often should the ventilation openings be cleaned, and with what?",
+      "reference": "They should be cleaned every six months with a dry, soft brush. A hose, pressure washer or wet cloth must never be used.",
+      "reference_page": 4,
+      "evidence": "every six months with a dry, soft brush"
+    },
+    {
+      "id": "q10",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What does a flashing amber light mean?",
+      "reference": "A flashing amber light means the battery has detected an over-temperature condition and has reduced its output (derated) to cool down.",
+      "reference_page": 5,
+      "evidence": "A flashing amber light means"
+    },
+    {
+      "id": "q11",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "What does error code E27 mean?",
+      "reference": "E27 means the grid frequency is out of the permitted range, which is usually a utility problem and clears when the grid stabilises.",
+      "reference_page": 5,
+      "evidence": "E27 means the grid frequency is out of the permitted range"
+    },
+    {
+      "id": "q12",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How do I restart the battery if it stops responding?",
+      "reference": "Hold the power button for 10 seconds until the light turns off, wait one minute, then press the button once to start again. A restart does not erase settings or history.",
+      "reference_page": 5,
+      "evidence": "hold the power button for 10 seconds"
+    },
+    {
+      "id": "q13",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How long is the battery warranty?",
+      "reference": "The cells and battery management system are covered for 12 years or 30 MWh of total energy throughput, whichever comes first.",
+      "reference_page": 6,
+      "evidence": "12 years or for 30 MWh of total energy throughput"
+    },
+    {
+      "id": "q14",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "How much of its original capacity is the battery guaranteed to keep at the end of the warranty?",
+      "reference": "At least 70 percent of its original usable capacity.",
+      "reference_page": 6,
+      "evidence": "at least 70 percent of its original usable capacity"
+    },
+    {
+      "id": "q15",
+      "pdf": "aurora_x200_guide.pdf",
+      "question": "Is the warranty still valid if the battery was installed by someone who is not a certified electrician?",
+      "reference": "No. The warranty is void if the system was installed by someone who is not a certified electrician.",
+      "reference_page": 6,
+      "evidence": "installed by someone who is not a certified electrician"
+    }
+  ]
+}

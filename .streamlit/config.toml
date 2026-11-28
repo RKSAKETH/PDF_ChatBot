@@ -1,2 +1,4 @@
+# Streamlit settings for this project (read automatically when the app starts).
 [browser]
+# Do not send anonymous usage statistics to Streamlit.
 gatherUsageStats = false

@@ -1,0 +1,16 @@
+# A "judge" model for the evaluation, built on top of a model you already have.
+#
+# Why: RAGAS talks to Ollama through its OpenAI-compatible address, which cannot set the
+# context window per request. Ollama's default window can be small enough to silently
+# cut off RAGAS's long prompts, giving garbage scores. This file bakes in a bigger one.
+#
+# Create it once (run from the project root):
+#     ollama create ragas-judge -f evaluation/Modelfile
+# Then use it:
+#     python -m evaluation.run_eval --judge-model ragas-judge
+#
+# To judge with a stronger model, change the FROM line to one you have pulled, e.g. a
+# 7B or 8B model, and re-create ragas-judge. A bigger judge gives more trustworthy scores.
+FROM llama3.2:3b
+PARAMETER num_ctx 8192
+PARAMETER temperature 0

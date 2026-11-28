@@ -1,5 +1,11 @@
+# Secrets and local settings
 .env
+# Python virtual environment (recreated from requirements.txt)
 .venv/
+# Your indexed documents (the ChromaDB database)
 data/
+# Python and pytest caches
 __pycache__/
 .pytest_cache/
+# Cached judge-model answers from `run_eval --cache`
+evaluation/.cache/
