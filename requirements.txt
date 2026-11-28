@@ -1,0 +1,6 @@
+chromadb>=1.5
+ollama>=0.6
+pypdf>=7.2
+python-dotenv>=1.2
+streamlit>=1.67
+pytest>=9.0
